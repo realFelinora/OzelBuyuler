@@ -1,0 +1,31 @@
+onek: "<dark_gray>[<light_purple>✦ Büyü</light_purple>]</dark_gray> "
+buyu:
+  yildirim: {ad: "Yıldırım", esya: "Kılıç", aciklama: "Her %vurus%. vuruşta düşmana yıldırım düşer."}
+  can_emici: {ad: "Can Emici", esya: "Kılıç", aciklama: "Vurdukça can kazanırsın."}
+  tunel: {ad: "Tünel", esya: "Kazma", aciklama: "3x3 kazar. Eğilirsen tek blok kırar."}
+  firinci: {ad: "Fırıncı", esya: "Kazma", aciklama: "Madenler erimiş olarak düşer."}
+  isinlanma: {ad: "Işınlanma", esya: "Yay", aciklama: "Okun düştüğü yere ışınlanırsın."}
+  patlayan_ok: {ad: "Patlayan Ok", esya: "Yay", aciklama: "Ok patlar, bloklara zarar vermez."}
+  lav_yuruyusu: {ad: "Lav Yürüyüşü", esya: "Bot", aciklama: "Lavın üstünde yürürsün."}
+  dokuz_can: {ad: "9 Can", esya: "Göğüslük", aciklama: "Ölecekken seni bir kez kurtarır."}
+menu:
+  baslik: "Özel Büyüler"
+  esya: "<gray>Eşya: <white>%esya%"
+  seviye: "<gray>En yüksek seviye: <white>%seviye%"
+  masa: "<green>✔ Büyü masasından çıkar"
+  nadir: "<gold>★ Masadan çıkmaz, çok nadir"
+  kapali: "<red>✘ Bu sunucuda kapalı"
+  al: "<yellow>Tıkla: kitabını al"
+yildirim-sayac: "<yellow>⚡ %sayi%/%toplam%"
+bekleme: "<red>%buyu%: %saniye% sn"
+dokuz-can: "<gold><bold>9 CAN"
+dokuz-can-alt: "<gray>Kediler hep dört ayak üstüne düşer"
+dokuz-can-hazir: "<green>9 Can yeniden hazır."
+verildi: "<green>%oyuncu% kitabı aldı: <white>%buyu% %seviye%"
+basildi: "<green>Eşyana basıldı: <white>%buyu% %seviye%"
+uymaz: "<red>Bu büyü elindeki eşyaya uymuyor."
+yenilendi: "<green>Ayarlar yenilendi. Masa, köylü, ağırlık ve dil için yeniden başlat."
+yetki-yok: "<red>Bunun için yetkin yok."
+oyuncu-yok: "<red>Oyuncu bulunamadı."
+buyu-yok: "<red>Böyle bir büyü yok."
+kullanim: "<gray>/buyu <white>| <gray>/buyu ver (oyuncu) (büyü) [seviye] <white>| <gray>/buyu bas (büyü) [seviye] <white>| <gray>/buyu yenile"

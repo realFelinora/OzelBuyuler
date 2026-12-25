@@ -1,0 +1,11 @@
+name: OzelBuyuler
+version: '${version}'
+main: dev.felinora.ozelbuyuler.OzelBuyuler
+bootstrapper: dev.felinora.ozelbuyuler.Onyukleyici
+api-version: '1.21.11'
+authors: [realFelinora]
+description: Büyü masasından çıkan 8 özel büyü - yıldırım, can emici, tünel, fırıncı, ışınlanma, patlayan ok, lav yürüyüşü, 9 can.
+permissions:
+  ozelbuyuler.yonetici:
+    description: /buyu ver, /buyu bas, /buyu yenile
+    default: op

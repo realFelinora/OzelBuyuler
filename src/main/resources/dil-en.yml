@@ -1,0 +1,31 @@
+onek: "<dark_gray>[<light_purple>✦ Enchants</light_purple>]</dark_gray> "
+buyu:
+  yildirim: {ad: "Thunderstrike", esya: "Sword", aciklama: "Every %vurus% hits, lightning strikes your target."}
+  can_emici: {ad: "Life Steal", esya: "Sword", aciklama: "Heals you as you hit."}
+  tunel: {ad: "Tunnel", esya: "Pickaxe", aciklama: "Mines 3x3. Sneak to break a single block."}
+  firinci: {ad: "Smelter", esya: "Pickaxe", aciklama: "Ores drop already smelted."}
+  isinlanma: {ad: "Teleport", esya: "Bow", aciklama: "Teleports you to where the arrow lands."}
+  patlayan_ok: {ad: "Explosive Arrow", esya: "Bow", aciklama: "Arrows explode without hurting blocks."}
+  lav_yuruyusu: {ad: "Lava Walker", esya: "Boots", aciklama: "Walk on top of lava."}
+  dokuz_can: {ad: "Nine Lives", esya: "Chestplate", aciklama: "Saves you once when you would die."}
+menu:
+  baslik: "Custom Enchants"
+  esya: "<gray>Item: <white>%esya%"
+  seviye: "<gray>Max level: <white>%seviye%"
+  masa: "<green>✔ Found in the enchanting table"
+  nadir: "<gold>★ Very rare, not in the table"
+  kapali: "<red>✘ Disabled on this server"
+  al: "<yellow>Click: get the book"
+yildirim-sayac: "<yellow>⚡ %sayi%/%toplam%"
+bekleme: "<red>%buyu%: %saniye%s"
+dokuz-can: "<gold><bold>NINE LIVES"
+dokuz-can-alt: "<gray>Cats always land on their feet"
+dokuz-can-hazir: "<green>Nine Lives is ready again."
+verildi: "<green>%oyuncu% received: <white>%buyu% %seviye%"
+basildi: "<green>Applied to your item: <white>%buyu% %seviye%"
+uymaz: "<red>That enchant does not fit the item in your hand."
+yenilendi: "<green>Config reloaded. Restart for table, villager, weight and language."
+yetki-yok: "<red>You don't have permission."
+oyuncu-yok: "<red>Player not found."
+buyu-yok: "<red>Unknown enchant."
+kullanim: "<gray>/buyu <white>| <gray>/buyu ver (player) (enchant) [level] <white>| <gray>/buyu bas (enchant) [level] <white>| <gray>/buyu yenile"

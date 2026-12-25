@@ -1,0 +1,85 @@
+# Özel Büyüler ayarları
+# Dil: tr veya en (büyü isimleri için sunucuyu yeniden başlat)
+dil: tr
+
+# Büyülerin çalışmadığı dünyalar
+haric-dunyalar: []
+
+# Her büyüde:
+#   acik    : false yaparsan etkisi durur ve masadan çıkmaz (eşyaların üstündeki büyü silinmez)
+#   masa    : büyü masasından çıksın mı            (yeniden başlatma ister)
+#   koylu   : kütüphaneci köylü satabilsin mi      (yeniden başlatma ister)
+#   agirlik : çıkma şansı, 1 çok nadir - 10 sık    (yeniden başlatma ister)
+# Diğer ayarlar /buyu yenile ile hemen geçerli olur.
+buyuler:
+  yildirim:
+    acik: true
+    masa: true
+    koylu: true
+    agirlik: 2
+    # Kaç vuruşta bir yıldırım düşsün
+    vurus: 5
+    # Seviye başına yıldırım hasarı (2 = 1 kalp)
+    hasar: 3.0
+  can_emici:
+    acik: true
+    masa: true
+    koylu: true
+    agirlik: 2
+    # Seviye başına, verilen hasarın yüzde kaçı can olarak dönsün
+    yuzde: 8
+    # Tek vuruşta en fazla kazanılacak can
+    en-fazla: 3.0
+  tunel:
+    acik: true
+    masa: true
+    koylu: true
+    agirlik: 1
+  firinci:
+    acik: true
+    masa: true
+    koylu: true
+    agirlik: 2
+    # Fırındaki gibi az miktarda XP de versin mi
+    xp: true
+    eritilenler:
+      RAW_IRON: IRON_INGOT
+      RAW_GOLD: GOLD_INGOT
+      RAW_COPPER: COPPER_INGOT
+  isinlanma:
+    acik: true
+    masa: true
+    koylu: true
+    agirlik: 1
+    # Saniye
+    bekleme: 6
+    # Işınlanınca alınan hasar (ender incisi gibi)
+    hasar: 2.0
+  patlayan_ok:
+    acik: true
+    masa: true
+    koylu: true
+    agirlik: 2
+    # Seviye başına patlama hasarı
+    hasar: 3.0
+    yaricap: 3.0
+    bekleme: 3
+  lav_yuruyusu:
+    acik: true
+    masa: true
+    koylu: true
+    agirlik: 1
+    # Bloklar kaç saniye sonra tekrar lava dönsün
+    sure: 4
+  dokuz_can:
+    acik: true
+    masa: false
+    koylu: false
+    agirlik: 1
+    # Tekrar çalışması için geçen süre (saniye)
+    bekleme: 600
+    # Kurtulunca kalan can (2 = 1 kalp)
+    can: 8.0
+    # Bu yaratıklar ölünce yüzde kaç ihtimalle 9 Can kitabı düşsün
+    dusme:
+      WITHER: 25
